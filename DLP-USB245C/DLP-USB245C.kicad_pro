@@ -60,7 +60,28 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_issues|103034340|90695659|9ab96d92-47d9-49f5-812d-8df21a240c11|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_issues|105779753|88103801|c0e4dd21-7ecb-44be-987e-f0b8a5166610|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_issues|107457500|99640000|f728c324-e0a7-48e9-9c0d-42f55a092424|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_edge_clearance|103150000|80000000|91d1f2fc-9daf-410d-86d0-9f6a41203689|63e53ac7-97ab-4d6c-b86e-c21101a34324",
+          ""
+        ],
+        [
+          "silk_edge_clearance|112090000|80000000|91d1f2fc-9daf-410d-86d0-9f6a41203689|ad4b3552-bae4-4d94-99d2-22bb69afca95",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -650,7 +671,7 @@
         "uuid": "e7856174-eaee-49a8-8a87-bad128e5b3fc"
       }
     ],
-    "used_designators": "IC1-2,R1-6,J1-4,C1-2,C4,C7-8,#PWR1-14,FB1,F1,TH1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

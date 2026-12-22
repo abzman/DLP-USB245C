@@ -4118,6 +4118,17 @@
 				(justify left top)
 			)
 		)
+		(property "Recommended PN" "USBLC6-2SC6"
+			(at 97.79 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4446b081-4c60-4869-997b-6b7fe7b1b899")
 		)
@@ -4211,6 +4222,17 @@
 				)
 			)
 		)
+		(property "Recommended PN" "MF-PSMF050X-2"
+			(at 67.31 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2237dd29-256b-49c5-b0fb-ed1d65d1052d")
 		)
@@ -4293,6 +4315,17 @@
 				)
 			)
 		)
+		(property "Recommended PN" "CL10B474KA8NNNC"
+			(at 76.2 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bd501fc9-7eff-408e-a79a-790a0f401e59")
 		)
@@ -4364,6 +4397,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 119.38 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Recommended PN" "CC0603KRX7R9BB103"
 			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4456,6 +4500,17 @@
 				)
 			)
 		)
+		(property "Recommended PN" "CL10C470JB8NNNC"
+			(at 143.51 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4c3a1df3-6b9b-431e-b2df-fb52fe1ca181")
 		)
@@ -4527,6 +4582,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 152.4 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Recommended PN" "CC0603KRX7R9BB104"
 			(at 152.4 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4687,6 +4753,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 25.4 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Recommended PN" "0603WAF5101T5E"
 			(at 25.4 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5013,6 +5090,17 @@
 				)
 			)
 		)
+		(property "Recommended PN" "CL10C470JB8NNNC"
+			(at 133.35 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c09d2cea-2866-4aff-a42d-527ecc9fcc95")
 		)
@@ -5170,6 +5258,17 @@
 				)
 			)
 		)
+		(property "Recommended PN" "TSM-109-01-T-SV-P"
+			(at 237.49 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fdb8d712-9cbd-4504-bd9c-68585b8c4661")
 		)
@@ -5290,6 +5389,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 85.09 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Recommended PN" "0603WAF5101T5E"
 			(at 85.09 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5528,6 +5638,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 200.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Recommended PN" "CC0603KRX7R9BB104"
 			(at 200.66 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6094,6 +6215,17 @@
 				(justify bottom)
 			)
 		)
+		(property "Recommended PN" "USB4105-GF-A"
+			(at 55.88 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "B8"
 			(uuid "2f714032-2e23-4426-a685-1fc4d98a790b")
 		)
@@ -6207,6 +6339,17 @@
 		)
 		(property "Description" "Ferrite bead"
 			(at 129.54 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Recommended PN" ""
+			(at 129.54 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6358,6 +6501,17 @@
 				(justify left top)
 			)
 		)
+		(property "Recommended PN" "FT245RL-REEL"
+			(at 161.29 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "c9fa089d-204d-4dce-80a2-ec26944a4803")
 		)
@@ -6507,6 +6661,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 144.78 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Recommended PN" "TRJB106K016RRJ"
 			(at 144.78 57.15 0)
 			(hide yes)
 			(show_name no)
