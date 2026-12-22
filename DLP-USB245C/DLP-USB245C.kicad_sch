@@ -5258,7 +5258,18 @@
 				)
 			)
 		)
-		(property "Recommended PN" "TSM-109-01-T-SV-P"
+		(property "Recommended PN" "HX PZ2.54-1x9P TP-YQ"
+			(at 237.49 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Originally designed PN" "TSM-109-01-T-SV-P"
 			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)

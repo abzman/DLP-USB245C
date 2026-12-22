@@ -3643,12 +3643,25 @@
 				)
 			)
 		)
-		(property "Recommended PN" "TSM-109-01-T-SV-P"
+		(property "Recommended PN" "HX PZ2.54-1x9P TP-YQ"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7dccf2ed-ec27-42bb-87b9-949e59e4b078")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Originally designed PN" "TSM-109-01-T-SV-P"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "757f684f-65a3-453d-8c91-61aec3df588b")
 			(effects
 				(font
 					(size 1 1)
